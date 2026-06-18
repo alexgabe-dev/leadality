@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Leadality",
+  "description": "AI-powered B2B lead intent radar for agencies, consultants, and freelancers.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

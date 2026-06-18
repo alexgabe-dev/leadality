@@ -25,7 +25,7 @@ export default function AppLayout() {
             <div className="w-8 h-8 bg-black rounded-xl flex items-center justify-center shadow-md">
               <div className="w-4 h-4 bg-white rounded-sm rotate-45"></div>
             </div>
-            <span className="font-bold tracking-tight text-xl italic">SignalScout</span>
+            <span className="font-bold tracking-tight text-xl italic">Leadality</span>
           </Link>
         </div>
         

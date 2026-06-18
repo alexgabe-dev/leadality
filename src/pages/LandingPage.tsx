@@ -9,7 +9,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Radar className="w-6 h-6" />
-            <span className="font-semibold tracking-tight text-lg">SignalScout</span>
+            <span className="font-semibold tracking-tight text-lg">Leadality</span>
           </div>
           <div className="flex items-center gap-4">
             <Link to="/pricing" className="text-sm font-medium text-gray-600 hover:text-black">Pricing</Link>
@@ -32,7 +32,7 @@ export default function LandingPage() {
             Find people who are already looking for what you sell.
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mb-10">
-            SignalScout monitors public conversations and uses AI to find high-intent B2B leads for agencies, consultants, and freelancers.
+            Leadality monitors public conversations and uses AI to find high-intent B2B leads for agencies, consultants, and freelancers.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Link to="/login" className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-black text-white font-medium hover:bg-gray-800 transition-colors text-lg">
@@ -48,14 +48,14 @@ export default function LandingPage() {
         <section className="py-24 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold tracking-tight">How SignalScout works</h2>
+              <h2 className="text-3xl font-bold tracking-tight">How Leadality works</h2>
               <p className="text-gray-600 mt-4 max-w-2xl mx-auto">Set up your radar once, and get a daily stream of qualified opportunities straight to your inbox.</p>
             </div>
 
             <div className="grid md:grid-cols-4 gap-8">
               {[
                 { step: '1', title: 'Describe your service', desc: 'Tell the AI what you sell and who you help.' },
-                { step: '2', title: 'We monitor sources', desc: 'SignalScout scans Reddit, Hacker News & more.' },
+                { step: '2', title: 'We monitor sources', desc: 'Leadality scans Reddit, Hacker News & more.' },
                 { step: '3', title: 'AI scores intent', desc: 'Our engine filters out noise and finds true intent.' },
                 { step: '4', title: 'You get leads', desc: 'Receive qualified leads categorized by urgency.' }
               ].map((item, i) => (
@@ -76,9 +76,9 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
           <div className="flex items-center gap-2 mb-4 md:mb-0">
             <Radar className="w-5 h-5 text-gray-400" />
-            <span className="font-medium text-gray-600">SignalScout</span>
+            <span className="font-medium text-gray-600">Leadality</span>
           </div>
-          <p className="text-sm text-gray-500">© 2026 SignalScout MVP. All rights reserved.</p>
+          <p className="text-sm text-gray-500">© 2026 Leadality. All rights reserved.</p>
         </div>
       </footer>
     </div>

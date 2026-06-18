@@ -38,7 +38,7 @@ export default function Login() {
             <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center shadow-sm shadow-indigo-200 group-hover:scale-105 transition-transform">
               <Radar className="w-6 h-6 text-white" />
             </div>
-            <span className="font-bold text-2xl tracking-tight text-slate-900">SignalScout</span>
+            <span className="font-bold text-2xl tracking-tight text-slate-900">Leadality</span>
           </Link>
         </div>
         <h2 className="mt-6 text-center text-2xl font-bold tracking-tight text-slate-900">
@@ -68,7 +68,7 @@ export default function Login() {
                   value={email}
                   onChange={e => setEmail(e.target.value)}
                   className={inputClasses}
-                  placeholder="demo@signalscout.com"
+                  placeholder="demo@leadality.com"
                 />
               </div>
             </div>

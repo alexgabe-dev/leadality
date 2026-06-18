@@ -1,6 +1,6 @@
-# SignalScout MVP
+# Leadality
 
-SignalScout is a B2B lead intent radar. It monitors public conversations and uses AI to find high-intent B2B leads for agencies, consultants, and freelancers.
+Leadality is a B2B lead intent radar. It monitors public conversations and uses AI to find high-intent B2B leads for agencies, consultants, and freelancers.
 
 ## 🚀 Setup Instructions
 
